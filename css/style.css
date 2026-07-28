@@ -1,6 +1,16 @@
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
 }
 
 header {
@@ -10,41 +20,64 @@ header {
     display: flex;
     justify-content: center;
 }
+
 footer {
     background-color: #333;
     color: white;
     text-align: center;
     padding: 20px;
+    width: 100%;
 }
+
 .header1 {
     background-color: #312e2e;
     color: rgb(230, 44, 44);
     padding: 20px;
     display: flex;
     justify-content: center;
+    gap: 30px;
 }
-a:link{  
+
+.main-container {
+    flex: 1;
+    display: flex;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #008080;
+    padding: 20px;
+}
+
+.main-content {
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+}
+
+.header1 a {  
     display: flex;
     justify-content: center;
-    color: rgb(228, 229, 233);
+    align-items: center;
+    color: rgb(212, 83, 40);
     text-decoration: none;
     font-size: 30px;
     font-weight: bold;
     font-family: Arial, Helvetica, sans-serif;
     background-color: white;
-    padding-left: 20px;
-    padding-right: 20px;
+    padding: 5px 20px;
     border-radius: 7px;
-    margin-left: 50px;
-    margin-right: 50px;
 }
 
-/* ทำให้ข้อความกับโลโก้จัดเเนวเดียวกันไม่ตก */
+.header1 a:hover {
+    opacity: 0.9;
+}
+
 .header-content {
     display: flex;
     align-items: center;
 }
-/*ชื่อร้าน*/
+
 .sptext {
     font-size: 70px;
     font-weight: bold;
