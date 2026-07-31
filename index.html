@@ -16,49 +16,73 @@
     </header>
 
     <div class="header1">
-        <a href="product.html">Products</a>
+        <a href="products.html">Products</a>
         <a href="cart.html">Cart</a>
-        <a href="contact.html">Contact</a>
     </div>
 
     <div class="main-container">
         <nav class="sidebar">
-            ok
-            <br>
-            ok
+            <h3>หมวดหมู่สินค้า</h3>
+            <ul class="category-list">
+                <li><a href="products.html#cpu">CPU</a></li>
+                <li><a href="products.html#mainboard">Mainboard</a></li>
+                <li><a href="products.html#gpu">Graphics Card</a></li>
+                <li><a href="products.html#ram">RAM</a></li>
+                <li><a href="products.html#storage">Storage</a></li>
+            </ul>
         </nav>
         
         <main class="main-content">
-            <h1>CONTENT</h1>
+            <h1>ยินดีต้อนรับสู่ Computer-IT shop</h1>
+            
+            <section class="intro">
+                <p>ร้านขายอุปกรณ์คอมพิวเตอร์ CPU, Mainboard, Graphics Card, RAM, และ Storage </p>
+            </section>
 
-            <div class="product">
-                <article class="product-box">
-                    <a>
-                        <img src="img/in512.png" class="product-img" alt="CPU CORE I5-12400 LGA 1700 (NEXT)" width="200" height="200">
-                    </a>
-                    <a href="product-detail-1.html">
-                        <h4 style="color: white;">รายละเอียดสินค้า</h4>
-                        <br>
-                    </a>
-                    <h2 style="color: white;">CPU CORE I5-12400 LGA 1700 (NEXT)</h2>
-                    <br>
-                    <h3 style="color: red;">6,750 BATH</h3>
-                </article>
+            <section class="featured">
+                <h2>สินค้าแนะนำ</h2>
+                <div class="product">
+                    <article class="box">
+                        <img src="img/in512.png" class="img" alt="CPU CORE I5-12400">
+                        <h4><a href="product-detail-1.html?product=cpu-i5">CPU CORE i5-12400</a></h4>
+                        <p>6-core / 12-thread</p>
+                        <div class="pactions">
+                            <span class="price">6,750 BATH</span>
+                            <button type="button">ใส่ตะกร้า</button>
+                        </div>
+                    </article>
 
-                <article class="product-box">
-                    <a href="product-detail-1.html">    
-                        <img src="img/product2.jpg" class="product-img" alt="สินค้า 2">
-                    </a>
-                    <h2 style="color: white;">[สินค้า 2]</h2>
-                </article>
+                    <article class="box">
+                        <img src="img/in7-127.png" class="img" alt="CPU CORE I7-12700K">
+                        <h4><a href="product-detail-1.html?product=cpu-i7">CPU CORE i7-12700K</a></h4>
+                        <p>12-core / 20-thread</p>
+                        <div class="pactions">
+                            <span class="price">9,900 BATH</span>
+                            <button type="button">ใส่ตะกร้า</button>
+                        </div>
+                    </article>
 
-                <article class="product-box">
-                    <a href="product-detail-1.html">
-                        <img src="img/product3.jpg" class="product-img" alt="สินค้า 3">
-                    </a>
-                    <h2 style="color: white;">[สินค้า 3]</h2>
-                </article>
-            </div>
+                    <article class="box">
+                        <img src="img/rtx4070.png" class="img" alt="RTX 4070">
+                        <h4><a href="product-detail-1.html?product=gpu-4070">RTX 4070</a></h4>
+                        <p>12GB GDDR6X</p>
+                        <div class="pactions">
+                            <span class="price">24,500 BATH</span>
+                            <button type="button">ใส่ตะกร้า</button>
+                        </div>
+                    </article>
+
+                    <article class="box">
+                        <img src="img/ssd1tb.png" class="img" alt="SSD 1TB">
+                        <h4><a href="product-detail-1.html?product=ssd-1tb">SSD 1TB</a></h4>
+                        <p>NVMe High Speed</p>
+                        <div class="pactions">
+                            <span class="price">1,850 BATH</span>
+                            <button type="button">ใส่ตะกร้า</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
         </main>
     </div>
 

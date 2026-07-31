@@ -8,7 +8,6 @@
     <link rel="stylesheet" href="css/content.css">
 </head>
 <body>
-    <!-- โครงสร้างเดิม: Header & Nav -->
     <header>
         <nav class="header-content">
             <img src="img/logo.jpg" class="shop-logo" alt="Logo">
@@ -17,34 +16,37 @@
     </header>
 
     <div class="header1">
-        <a href="product.html">Products</a>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
         <a href="cart.html">Cart</a>
-        <a href="contact.html">Contact</a>
     </div>
 
-    <!-- โครงสร้างเดิม: Main Container & Sidebar -->
     <div class="main-container">
         <nav class="sidebar">
-            ok
-            <br>
-            ok
+            <h3>หมวดหมู่สินค้า</h3>
+            <ul class="category-list">
+                <li><a href="products.html#cpu">CPU</a></li>
+                <li><a href="products.html#mainboard">Mainboard</a></li>
+                <li><a href="products.html#gpu">Graphics Card</a></li>
+                <li><a href="products.html#ram">RAM</a></li>
+                <li><a href="products.html#storage">Storage</a></li>
+            </ul>
         </nav>
         
-        <!-- ส่วน CONTENT: เปลี่ยนให้แสดงรายละเอียดเฉพาะ 1 สินค้า -->
         <main class="main-content">
             <h1>PRODUCT DETAIL</h1>
 
-            <div class="product-detail-box">
-                <div class="product-detail-img">
-                    <img src="img/in512.png" alt="CPU CORE I5-12400" width="300">
+            <div class="detail">
+                <div class="detail-img">
+                    <img id="detail-image" src="img/in512.png" alt="Product image">
                 </div>
 
-                <div class="product-detail-info">
-                    <h2 style="color: white;">CPU CORE I5-12400 LGA 1700 (NEXT)</h2>
+                <div class="detail-info">
+                    <h2>CPU CORE I5-12400 LGA 1700 (NEXT)</h2>
                     <h1 style="color: red;">6,750 BATH</h1>
                     
-                    <p style="color: white;"><strong>รายละเอียดสินค้า:</strong></p>
-                    <ul style="color: white;">
+                    <p><strong>รายละเอียดสินค้า:</strong></p>
+                    <ul>
                         <li>Socket : LGA 1700</li>
                         <li>CPU Cores : 6 / Threads : 12</li>
                         <li>Base Clock : 2.5 GHz / Boost Clock : 4.4 GHz</li>
@@ -53,13 +55,12 @@
 
                     <button type="button">ใส่ตะกร้า</button>
                     <br><br>
-                    <a href="product.html" style="color: yellow;">← ย้อนกลับไปหน้าสินค้า</a>
+                    <a href="products.html" style="color: yellow;">← กลับไปหน้าสินค้า</a>
                 </div>
             </div>
         </main>
     </div>
 
-    <!-- โครงสร้างเดิม: Footer -->
     <footer>
         <p>Copyright © 2026 Computer-IT shop</p>
     </footer>

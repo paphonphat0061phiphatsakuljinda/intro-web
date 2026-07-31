@@ -3,9 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Cart - Computer-IT shop</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/content.css">
 </head>
 <body>
-    
+    <header>
+        <nav class="header-content">
+            <img src="img/logo.jpg" class="shop-logo" alt="Logo">
+            <span class="sptext">Computer-IT shop</span>
+        </nav>
+    </header>
+
+    <div class="header1">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+    </div>
+
+    <div class="main-container">
+        <nav class="sidebar">
+            <h3>หมวดหมู่สินค้า</h3>
+            <ul class="category-list">
+                <li><a href="products.html#cpu">CPU</a></li>
+                <li><a href="products.html#mainboard">Mainboard</a></li>
+                <li><a href="products.html#gpu">Graphics Card</a></li>
+                <li><a href="products.html#ram">RAM</a></li>
+                <li><a href="products.html#storage">Storage</a></li>
+            </ul>
+        </nav>
+        
+        <main class="main-content">
+            <h1>ตะกร้าสินค้า</h1>
+
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>สินค้า</th>
+                        <th>ราคา</th>
+                        <th>จำนวน</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>CPU CORE i5-12400</td>
+                        <td>6,750 BATH</td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <td>RTX 4070</td>
+                        <td>24,500 BATH</td>
+                        <td>1</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="btns">
+                <a href="products.html" class="back">← กลับไปเลือกสินค้า</a>
+                <a href="confirm.html" class="confirm">ไปชำระเงิน</a>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>Copyright © 2026 Computer-IT shop</p>
+    </footer>
 </body>
 </html>

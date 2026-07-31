@@ -3,9 +3,82 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Confirm Order - Computer-IT shop</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/content.css">
 </head>
 <body>
-    
+    <header>
+        <nav class="header-content">
+            <img src="img/logo.jpg" class="shop-logo" alt="Logo">
+            <span class="sptext">Computer-IT shop</span>
+        </nav>
+    </header>
+
+    <div class="header1">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+    </div>
+
+    <div class="main-container">
+        <nav class="sidebar">
+            <h3>หมวดหมู่สินค้า</h3>
+            <ul class="category-list">
+                <li><a href="products.html#cpu">CPU</a></li>
+                <li><a href="products.html#mainboard">Mainboard</a></li>
+                <li><a href="products.html#gpu">Graphics Card</a></li>
+                <li><a href="products.html#ram">RAM</a></li>
+                <li><a href="products.html#storage">Storage</a></li>
+            </ul>
+        </nav>
+        
+        <main class="main-content">
+            <h1>ยืนยันคำสั่งซื้อ</h1>
+
+            <section class="confirm-sec">
+                <div class="success">
+                    <h2>ขอบคุณสำหรับการสั่งซื้อ</h2>
+                </div>
+
+                <div class="order">
+                    <h3>รายการสินค้า</h3>
+                    <table class="summary">
+                        <thead>
+                            <tr>
+                                <th>สินค้า</th>
+                                <th>จำนวน</th>
+                                <th>ราคา</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>CPU CORE i5-12400</td>
+                                <td>1</td>
+                                <td>6,750 BATH</td>
+                            </tr>
+                            <tr>
+                                <td>RTX 4070</td>
+                                <td>1</td>
+                                <td>24,500 BATH</td>
+                            </tr>
+                            <tr class="total">
+                                <td colspan="2">รวม</td>
+                                <td>31,250 BATH</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="cactions">
+                    <a href="products.html" class="back">← กลับไปเลือกสินค้า</a>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>Copyright © 2026 Computer-IT shop</p>
+    </footer>
 </body>
 </html>
